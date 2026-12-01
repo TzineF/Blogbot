@@ -1,0 +1,12 @@
+
+*.ts linguist-detectable
+*.tsx linguist-detectable
+*.mjs linguist-detectable
+*.css linguist-detectable
+*.py linguist-detectable
+*.ipynb linguist-detectable
+
+*.json linguist-detectable
+*.toml linguist-detectable
+package-lock.json -linguist-detectable
+uv.lock -linguist-detectable
