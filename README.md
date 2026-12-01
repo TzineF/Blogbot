@@ -51,7 +51,7 @@ Create a `.env` file in the project root. Use your own credentials in place of t
 ```dotenv
 GOOGLE_API_KEY=your-google-api-key
 TAVILY_API_KEY=your-tavily-api-key
-DATABASE_URL=postgresql://username:password@database-host:5432/database_name?sslmode=require
+DATABASE_URL=postgresql-url
 FRONTEND_ORIGIN=http://localhost:3000
 ```
 
