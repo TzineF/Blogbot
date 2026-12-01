@@ -1,0 +1,8 @@
+# Include application source and research notebooks in GitHub's language statistics.
+*.js    linguist-detectable
+*.mjs   linguist-detectable
+*.ts    linguist-detectable
+*.tsx   linguist-detectable
+*.py    linguist-detectable
+*.ipynb linguist-detectable
+*.css   linguist-detectable
