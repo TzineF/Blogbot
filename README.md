@@ -1,6 +1,14 @@
-﻿# Draftr
+# Draftr
+
+![Python 3.14+](https://img.shields.io/badge/Python-3.14%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js 15](https://img.shields.io/badge/Next.js-15-111111?style=flat-square&logo=nextdotjs&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-workflow-27644F?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-checkpoints-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 Draftr turns a technical topic into a Markdown article. Enter a prompt and follow the workflow as it decides whether to research the topic, builds an outline, and drafts sections in parallel. When the run finishes, you can read the article in a scrollable preview or download it as a `.md` file.
+
+![Draftr poster showing a sample technical article prompt and the Run agent button](docs/draftr-poster.jpg)
 
 ## Features
 
@@ -114,7 +122,7 @@ Progress events include `step`, `message`, and `progress`. The outline event als
 | [`app.py`](app.py) | FastAPI endpoints, SSE formatting, and Markdown downloads |
 | [`Frontend/`](Frontend/) | Next.js workspace, UI components, and streaming client |
 | [`Agents/`](Agents/) | Workflow experiments and example notebooks |
-| [`brag-output/`](brag-output/) | Project launch video, poster, and editable composition |
+| [`docs/`](docs/) | README artwork |
 | `outputs/` | Generated Markdown files, created at runtime |
 
 ## Troubleshooting
