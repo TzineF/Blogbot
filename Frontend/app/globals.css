@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+/*
+  Theme tokens. These follow shadcn/ui's variable names, so every shadcn
+  component picks them up. To re-theme the app, change only this block:
+  --primary is the orange-red accent, --background the near-black base,
+  and the glow in the body rule below is the warm haze at the top.
+*/
+:root {
+  --background: #0b0908;
+  --foreground: #f4f1ef;
+  --card: #131110;
+  --card-foreground: #f4f1ef;
+  --popover: #131110;
+  --popover-foreground: #f4f1ef;
+  --primary: #ff4a1c;
+  --primary-foreground: #ffffff;
+  --secondary: #1b1816;
+  --secondary-foreground: #f4f1ef;
+  --muted: #1b1816;
+  --muted-foreground: #8d8683;
+  --accent: #1b1816;
+  --accent-foreground: #f4f1ef;
+  --destructive: #ef4444;
+  --border: rgba(255, 255, 255, 0.07);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #ff4a1c;
+  --field: #0d0b0a;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --glow: rgba(150, 60, 22, 0.55);
+  --radius: 1.25rem;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-field: var(--field);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 6px);
+  --radius-sm: calc(var(--radius) - 10px);
+}
+
+@theme {
+  --shadow-glow: 0 0 24px rgba(255, 74, 28, 0.38);
+  --animate-rise: rise 0.35s ease both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    min-height: 100vh;
+    background-image: radial-gradient(
+      ellipse 80% 520px at 50% -60px,
+      var(--glow),
+      transparent 72%
+    );
+    background-repeat: no-repeat;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
